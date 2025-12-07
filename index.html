@@ -31,18 +31,16 @@
 
     <!-- Sobre mí -->
     <section id="sobre-mi">
-        <h2>Sobre mí</h2>
+        <h2>Habilidades</h2>
         <div class="about-content">
             <div class="about-text">
-                <p>Soy un desarrollador apasionado por crear soluciones web innovadoras y funcionales. Con experiencia en tecnologías modernas, me especializo en transformar ideas en productos digitales de alta calidad.</p>
+                <p>Soy editor de video, tengo conocimientos en marketing digital.</p>
                 <p>Mi enfoque está en escribir código limpio, crear interfaces intuitivas y ofrecer experiencias de usuario excepcionales.</p>
                 <div class="skills">
-                    <span class="skill-tag">JavaScript</span>
-                    <span class="skill-tag">React</span>
-                    <span class="skill-tag">Node.js</span>
-                    <span class="skill-tag">HTML/CSS</span>
-                    <span class="skill-tag">Python</span>
-                    <span class="skill-tag">UI/UX</span>
+                    <span class="skill-tag"><img src="images\images.png">Capcut</span>
+                    <span class="skill-tag"><img src="images\images (1).jpg" alt="Canva pro">Canva pro</span>
+                    <span class="skill-tag"><img src="images\png-transparent-adobe-premiere-pro-macos-bigsur-icon-thumbnail.png" alt="Adobe Premiere pro">Adobe Premiere pro</span>
+                    <span class="skill-tag" ><img src="images\png-transparent-adobe-premiere-pro-macos-bigsur-icon-thumbnail.png" alt="After Effects">After Effects</span>
                 </div>
             </div>
             <div class="about-image">
@@ -58,46 +56,62 @@
     <section id="proyectos">
         <h2>Mis Proyectos</h2>
         <div class="projects-grid">
-            <div class="project-card">
+            <div class="project-card" data-project="proyecto1">
                 <div class="project-image">🚀</div>
                 <div class="project-info">
-                    <h3>Proyecto 1</h3>
-                    <p>Aplicación web moderna con funcionalidades avanzadas y diseño responsive.</p>
+                    <h3>Proyecto 1 - Reels de Marketing</h3>
+                    <p>Colección de reels de video marketing con métricas en tiempo real.</p>
                     <div class="project-tags">
-                        <span class="tag">React</span>
-                        <span class="tag">Node.js</span>
-                        <span class="tag">MongoDB</span>
+                        <span class="tag">Video Marketing</span>
+                        <span class="tag">Edición</span>
+                        <span class="tag">Analytics</span>
                     </div>
                 </div>
             </div>
 
-            <div class="project-card">
+            <div class="project-card" data-project="proyecto2">
                 <div class="project-image">💼</div>
                 <div class="project-info">
-                    <h3>Proyecto 2</h3>
-                    <p>Sistema de gestión empresarial con dashboard interactivo y analytics en tiempo real.</p>
+                    <h3>Proyecto 2 - Contenido Corporativo</h3>
+                    <p>Videos corporativos profesionales con estadísticas de engagement.</p>
                     <div class="project-tags">
-                        <span class="tag">Vue.js</span>
-                        <span class="tag">Firebase</span>
-                        <span class="tag">Charts.js</span>
+                        <span class="tag">Corporativo</span>
+                        <span class="tag">Profesional</span>
+                        <span class="tag">Engagement</span>
                     </div>
                 </div>
             </div>
 
-            <div class="project-card">
+            <div class="project-card" data-project="proyecto3">
                 <div class="project-image">🎨</div>
                 <div class="project-info">
-                    <h3>Proyecto 3</h3>
-                    <p>Portafolio creativo para artista digital con galería interactiva y animaciones.</p>
+                    <h3>Proyecto 3 - Contenido Creativo</h3>
+                    <p>Reels creativos con animaciones y efectos visuales impactantes.</p>
                     <div class="project-tags">
-                        <span class="tag">HTML/CSS</span>
-                        <span class="tag">JavaScript</span>
-                        <span class="tag">GSAP</span>
+                        <span class="tag">Creativo</span>
+                        <span class="tag">Animaciones</span>
+                        <span class="tag">Efectos</span>
                     </div>
                 </div>
             </div>
         </div>
     </section>
+
+    <!-- Modal -->
+    <div class="modal" id="projectModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-header">
+                <h2 id="modalTitle">Título del Proyecto</h2>
+                <span class="live-indicator"></span>
+                <span class="live-text">EN VIVO</span>
+            </div>
+            <div class="reels-container" id="reelsContainer">
+                <!-- Los reels se generan aquí con JavaScript -->
+            </div>
+        </div>
+    </div>
 
     <!-- Contacto -->
     <section id="contacto">
